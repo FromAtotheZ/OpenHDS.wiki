@@ -1,0 +1,35 @@
+**OpenHDS** is a firmware patch and a set of tools for the OWON HDS200 / HDS300 handheld oscilloscopes: protocol
+decoding on the scope, list menus, a reworked multimeter with sensors and a limit alarm, colour themes, a PC app
+and an emulator.
+
+It is unofficial: not made, endorsed or supported by OWON. **It contains no OWON firmware.** The patcher page
+applies OpenHDS to OWON's own update file, which you download from OWON.
+
+![A decode result: one line at the bottom edge of the plot](https://raw.githubusercontent.com/FromAtotheZ/OpenHDS/main/docs/img/decode_line.png)
+
+## Start here
+
+1. **[[Models]]**: is your scope one of them, and which OWON file it needs.
+2. **[[Installing]]**: the patcher page and the update, in short.
+3. **[[Using OpenHDS|Using-OpenHDS]]**: what changes on the scope, and where to read more.
+4. **[[FAQ]]**: three beeps, slow keys, safe mode, the way back.
+
+Also: the **[[Desktop app|Desktop-app]]** and **[[Building and contributing|Building-and-contributing]]**.
+
+## Before you install
+
+- **Only the HDS2202S has been tested.** The other models run the same program, but nobody has tried OpenHDS
+  on their hardware yet.
+- A failed install can leave the scope dark. It then has to be opened and written back with a debug probe
+  ([RECOVERY.md](https://github.com/FromAtotheZ/OpenHDS/blob/main/docs/RECOVERY.md)).
+- You use it at your own risk; read the
+  [disclaimer](https://github.com/FromAtotheZ/OpenHDS#disclaimer).
+
+## Questions and reports
+
+- Questions and ideas: [Discussions](https://github.com/FromAtotheZ/OpenHDS/discussions)
+- Something does not work, or you tried it on your model:
+  [new issue](https://github.com/FromAtotheZ/OpenHDS/issues/new/choose)
+
+The full documentation lives in the repository ([README](https://github.com/FromAtotheZ/OpenHDS#readme),
+[docs/](https://github.com/FromAtotheZ/OpenHDS/tree/main/docs)); this wiki is a short guide that points into it.
