@@ -18,15 +18,21 @@ From OWON's download page; [[Getting OWON's firmware|Getting-OWON-firmware]] sho
 It refused the file: a wrong model, a wrong version or a damaged copy. Nothing was changed. Check the model and
 version on the About page against [[Models]], and make the file again from OWON's matching `Scope.upp`.
 
+<img src="https://raw.githubusercontent.com/FromAtotheZ/OpenHDS/main/docs/img/owon_about.png" alt="OWON's About page: model and version" width="420">
+
 ### The patcher page says "Not done".
 
 It tells you what is wrong with the file you chose and makes nothing. Usually it is another model's or another
 version's file. It lists the files it does patch.
 
+<img src="https://raw.githubusercontent.com/FromAtotheZ/OpenHDS/main/docs/img/patcher_4_not_done.png" alt="The patcher page refuses a file it has no patch for" width="480">
+
 ### Keys and menus feel slow.
 
 Screen memory is probably set to **Strips**: then every change redraws the whole screen, close to a second from key
 to picture. Set it back to **Full** in the System list (Screen memory) unless a feature asks for Strips.
+
+<img src="https://raw.githubusercontent.com/FromAtotheZ/OpenHDS/main/docs/img/scope_memory_strips.png" alt="The System list: Screen memory set to Strips" width="420">
 
 ### A menu or a key misbehaves.
 

@@ -10,6 +10,11 @@
 - The emulator ([tools/emu/](https://github.com/FromAtotheZ/OpenHDS/tree/main/tools/emu)) boots the firmware on
   the PC and shows its screen. Every build was run there before it went on a scope.
 
+  <img src="https://raw.githubusercontent.com/FromAtotheZ/OpenHDS/main/docs/img/emulator_window.png" alt="A picture from the emulator, with its note strip" width="480">
+
+  The emulator draws the scope's menu layer; a plain dotted grid stands in for the traces, and the strip at the
+  bottom says so.
+
 ## Contributing
 
 - **Reports from your model** help most right now: the

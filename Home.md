@@ -5,7 +5,16 @@ and an emulator.
 It is unofficial: not made, endorsed or supported by OWON. **It contains no OWON firmware.** The patcher page
 applies OpenHDS to OWON's own update file, which you download from OWON.
 
-![A decode result: one line at the bottom edge of the plot](https://raw.githubusercontent.com/FromAtotheZ/OpenHDS/main/docs/img/decode_line.png)
+| | |
+|---|---|
+| <img src="https://raw.githubusercontent.com/FromAtotheZ/OpenHDS/main/docs/img/decode_details_dmx.png" alt="Decoded DMX values as a list beside the waveform" width="360"> | <img src="https://raw.githubusercontent.com/FromAtotheZ/OpenHDS/main/docs/img/scope_meter_sensor.png" alt="The multimeter screen with a sensor and the limit alarm" width="360"> |
+| Decoding on the scope (a real HDS2202S) | The multimeter with a sensor and a limit alarm |
+| <img src="https://raw.githubusercontent.com/FromAtotheZ/OpenHDS/main/docs/img/scope_system.png" alt="The System menu as a list" width="360"> | <img src="https://raw.githubusercontent.com/FromAtotheZ/OpenHDS/main/docs/img/scope_meter_line.png" alt="The multimeter reading as one line on the scope screen" width="360"> |
+| OWON's menus as lists | The multimeter's reading while you use the scope |
+
+![The desktop app: a capture with its decoded packets](https://raw.githubusercontent.com/FromAtotheZ/OpenHDS/main/docs/img/app_capture.png)
+
+The desktop app on its simulated scope.
 
 ## Start here
 

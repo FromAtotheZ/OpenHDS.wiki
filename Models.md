@@ -13,6 +13,12 @@ OWON's own file for that model.
 **Check your version** on the About page of the System menu. Its first number must be the one in the table (2, 4
 or 8). If it is an older version of the same line (for example V2.3.0), install OWON's own current file first.
 
+<img src="https://raw.githubusercontent.com/FromAtotheZ/OpenHDS/main/docs/img/owon_about.png" alt="OWON's About page: model and version" width="480">
+
+The patcher page lists the same scopes, each with the OWON file it needs, and picks the right patch by itself:
+
+<img src="https://raw.githubusercontent.com/FromAtotheZ/OpenHDS/main/docs/img/patcher_1_open.png" alt="The patcher page lists the scopes and OWON's files" width="560">
+
 **Not supported:** scopes still on older firmware (HDS2102(S) V1.x or V2.0.x, HDS242/272 V3 to V6). A scope takes
 only files of its own first version number, so these cannot move to V8 either. An HDS272S on V6 refuses the files
 ("upgrade error 4") and stays as it is.
