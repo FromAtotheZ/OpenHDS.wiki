@@ -8,8 +8,10 @@ press **About** (1). Note the **model** and the **version**, for example HDS2202
 
 ![OWON's About page: model and version](https://raw.githubusercontent.com/FromAtotheZ/OpenHDS/main/docs/img/owon_about.png)
 
-(The picture comes from the project's emulator; the serial number is hidden here. Please don't post yours.) The first number of the version (2, 4 or 8) is the line your scope belongs to; it decides which
-file you download. If your version is not on the [[Models]] page, OpenHDS does not support your scope.
+(The picture comes from the project's emulator; the serial number is hidden here. Please don't post yours.)
+
+The first number of the version (2, 4 or 8) is the line your scope belongs to; it decides which file you
+download. If your version is not on the [[Models]] page, OpenHDS does not support your scope.
 
 ## 2. Find the file on OWON's site
 
