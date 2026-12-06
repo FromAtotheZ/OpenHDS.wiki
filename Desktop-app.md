@@ -9,10 +9,10 @@ eight protocols as the scope and has a simulated scope, so you can try it withou
 All pictures are of the app on its simulated scope (start it with `--sim`); the bus, the device IDs and the readings
 are made up by the simulator.
 
-**Bench**: a capture loop with the bytes under the waveform and the packet list (above), and statistics of timing
+**Oscilloscope** (called Bench before December 2026): a capture loop with the bytes under the waveform and the packet list (above), and statistics of timing
 and voltage against the limits, with the latest reply opened:
 
-<img src="https://raw.githubusercontent.com/FromAtotheZ/OpenHDS/main/docs/img/app_stats.png" alt="The Bench page: timing and voltage statistics against the limits" width="720">
+<img src="https://raw.githubusercontent.com/FromAtotheZ/OpenHDS/main/docs/img/app_stats.png" alt="The Oscilloscope page: timing and voltage statistics against the limits" width="720">
 
 **Remote**: the scope's own screen and keys. Each key you press goes to the scope, and a new picture of its screen
 follows. (On the simulated scope the picture is the simulator's own drawing.)
