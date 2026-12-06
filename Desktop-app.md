@@ -4,6 +4,42 @@ eight protocols as the scope and has a simulated scope, so you can try it withou
 
 ![The desktop app: a capture with its decoded packets](https://raw.githubusercontent.com/FromAtotheZ/OpenHDS/main/docs/img/app_capture.png)
 
+## The pages
+
+All pictures are of the app on its simulated scope (start it with `--sim`); the bus, the device IDs and the readings
+are made up by the simulator.
+
+**Bench**: a capture loop with the bytes under the waveform and the packet list (above), and statistics of timing
+and voltage against the limits, with the latest reply opened:
+
+<img src="https://raw.githubusercontent.com/FromAtotheZ/OpenHDS/main/docs/img/app_stats.png" alt="The Bench page: timing and voltage statistics against the limits" width="720">
+
+**Remote**: the scope's own screen and keys. Each key you press goes to the scope, and a new picture of its screen
+follows. (On the simulated scope the picture is the simulator's own drawing.)
+
+<img src="https://raw.githubusercontent.com/FromAtotheZ/OpenHDS/main/docs/img/app_remote.png" alt="The Remote page: the scope's screen and keys" width="720">
+
+**Multimeter**: the reading, MIN / AVG / MAX, a trend and a log to a file; on the right the meter's function, input
+and range, Hold and Relative, and the **Sensors** panel that sets the scope's sensor and limit alarm (here Scale,
+2 × reading in bar, alarm outside 1 to 3):
+
+<img src="https://raw.githubusercontent.com/FromAtotheZ/OpenHDS/main/docs/img/app_meter.png" alt="The Multimeter page with the Sensors panel" width="720">
+
+**Generator**: waveform and parameters with their limits, the output switch, a drawing of what is set, and the
+DMX / RDM test frames of the patched firmware:
+
+<img src="https://raw.githubusercontent.com/FromAtotheZ/OpenHDS/main/docs/img/app_generator.png" alt="The Generator page" width="720">
+
+**Themes**: the scope's own theme slots and the built-in themes, an editor with readability warnings, a preview of
+the scope's screen, and Preview / Save to the scope:
+
+<img src="https://raw.githubusercontent.com/FromAtotheZ/OpenHDS/main/docs/img/app_themes.png" alt="The Themes page" width="720">
+
+**Firmware update** (*Device* at the bottom left, then *Update firmware*): installs a `Scope.upp` over USB. It checks the package, makes the
+scope a drive, copies the file, waits for the restart and compares the build number:
+
+<img src="https://raw.githubusercontent.com/FromAtotheZ/OpenHDS/main/docs/img/app_update.png" alt="The firmware update dialog" width="720">
+
 ## Without Python (Windows)
 
 1. Download `OpenHDS-Desktop-windows.zip` from the
