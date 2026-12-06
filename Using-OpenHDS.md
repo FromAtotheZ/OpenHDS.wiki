@@ -66,6 +66,12 @@ app. [More](https://github.com/FromAtotheZ/OpenHDS/blob/main/docs/USING.md#theme
 | <img src="https://raw.githubusercontent.com/FromAtotheZ/OpenHDS/main/docs/img/scope_theme3.png" alt="The Vaporwave theme" width="320"> | <img src="https://raw.githubusercontent.com/FromAtotheZ/OpenHDS/main/docs/img/scope_theme4.png" alt="The Game Boy theme" width="320"> |
 | Vaporwave | Game Boy |
 
+All 15 themes, the eight built in and seven presets to load as your own:
+
+<img src="https://raw.githubusercontent.com/FromAtotheZ/OpenHDS/main/themes/all_themes.png" alt="All themes" width="720">
+
+How to put a preset on the scope: [themes/README.md](https://github.com/FromAtotheZ/OpenHDS/blob/main/themes/README.md).
+
 <img src="https://raw.githubusercontent.com/FromAtotheZ/OpenHDS/main/docs/img/theme_editor.png" alt="The theme editor in a browser" width="640">
 
 The theme editor (a page in your browser): pick the colours and see them on a preview of the scope's screen, then save the theme as a file for the scope.
