@@ -22,7 +22,8 @@ follows. (On the simulated scope the picture is the simulator's own drawing.)
 **Multimeter**: the reading, MIN / AVG / MAX, a trend and a log to a file; on the right the meter's function, input
 and range, Hold and Relative, and the **Sensors** panel that sets the scope's sensor and limit alarm (here Scale,
 2 × reading in bar, alarm outside 1 to 3). For a 4-20 mA sensor it has the scope's rows: Range low, Range high,
-Unit, Low current and High current:
+Unit, Low current and High current. Its Scope screen section switches Show on screen (the meter's reading on the
+scope screen) on and off:
 
 <img src="https://raw.githubusercontent.com/FromAtotheZ/OpenHDS/main/docs/img/app_meter.png" alt="The Multimeter page with the Sensors panel" width="720">
 
