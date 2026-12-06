@@ -1,6 +1,7 @@
 **[[Home]]**
 
 - [[Models]]
+- [[Getting OWON's firmware|Getting-OWON-firmware]]
 - [[Installing]]
 - [[Using OpenHDS|Using-OpenHDS]]
 - [[Desktop app|Desktop-app]]

@@ -9,10 +9,11 @@ applies OpenHDS to OWON's own update file, which you download from OWON.
 
 ## Start here
 
-1. **[[Models]]**: is your scope one of them, and which OWON file it needs.
-2. **[[Installing]]**: the patcher page and the update, in short.
-3. **[[Using OpenHDS|Using-OpenHDS]]**: what changes on the scope, and where to read more.
-4. **[[FAQ]]**: three beeps, slow keys, safe mode, the way back.
+1. **[[Models]]**: is your scope one of them.
+2. **[[Getting OWON's firmware|Getting-OWON-firmware]]**: downloading OWON's own file for your model, step by step.
+3. **[[Installing]]**: the patcher page and the update, in short.
+4. **[[Using OpenHDS|Using-OpenHDS]]**: what changes on the scope, and where to read more.
+5. **[[FAQ]]**: three beeps, slow keys, safe mode, the way back.
 
 Also: the **[[Desktop app|Desktop-app]]** and **[[Building and contributing|Building-and-contributing]]**.
 

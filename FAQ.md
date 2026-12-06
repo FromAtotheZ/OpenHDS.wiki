@@ -3,6 +3,10 @@
 No. The patcher page and the `.hdspatch` files hold only what OpenHDS adds. You supply OWON's own update file, and
 the page checks that it is exactly the file the patch was made for.
 
+### Where do I get OWON's firmware?
+
+From OWON's download page; [[Getting OWON's firmware|Getting-OWON-firmware]] shows it step by step.
+
 ### The scope beeped three times and started as before.
 
 It refused the file: a wrong model, a wrong version or a damaged copy. Nothing was changed. Check the model and

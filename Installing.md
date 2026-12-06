@@ -4,8 +4,8 @@ install.
 
 ## You need
 
-- OWON's own `Scope.upp` for your model, from [OWON's download page](https://en.owon.com.cn/download.html)
-  (see [[Models]] and INSTALL.md for what to choose there).
+- OWON's own `Scope.upp` for your model, from [OWON's download page](https://en.owon.com.cn/download.html):
+  **[[Getting OWON's firmware|Getting-OWON-firmware]]** shows where to click.
 - The patcher page `OpenHDS_patcher_build<N>.html` from the
   [latest release](https://github.com/FromAtotheZ/OpenHDS/releases/latest), and Firefox, Edge or Chrome.
 - A USB cable and a charged battery.

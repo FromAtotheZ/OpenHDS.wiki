@@ -27,4 +27,5 @@ Please tell us, good or bad, with the
 listed under the [model report](https://github.com/FromAtotheZ/OpenHDS/issues?q=label%3A%22model+report%22)
 label.
 
-The exact OWON file each patch needs: [release/models.md](https://github.com/FromAtotheZ/OpenHDS/blob/main/release/models.md).
+How to download OWON's file for your model: [[Getting OWON's firmware|Getting-OWON-firmware]]. The exact file each
+patch needs: [release/models.md](https://github.com/FromAtotheZ/OpenHDS/blob/main/release/models.md).
