@@ -37,8 +37,15 @@ These three are from a real HDS2202S decoding a DMX test frame from its own gene
   | <img src="https://raw.githubusercontent.com/FromAtotheZ/OpenHDS/main/docs/img/scope_meter.png" alt="The multimeter screen" width="320"> | <img src="https://raw.githubusercontent.com/FromAtotheZ/OpenHDS/main/docs/img/scope_meter_list.png" alt="The METER list with the sensor and alarm rows" width="320"> |
   | The meter screen | Its METER list |
 
-- **Sensors**: thermocouple, RTD, current clamp or shunt, dB, 4-20 mA loop, or Scale in your own unit.
+- **Sensors**: thermocouple, RTD, current clamp or shunt, dB, 4-20 mA loop in your own range and unit (with a loop
+  warning), or Scale in your own unit. Numbers and units are typed on the scope with an on-screen keypad.
   [More](https://github.com/FromAtotheZ/OpenHDS/blob/main/docs/USING.md#sensors)
+
+  | | |
+  |---|---|
+  | <img src="https://raw.githubusercontent.com/FromAtotheZ/OpenHDS/main/docs/img/scope_keypad.png" alt="The number keypad" width="320"> | <img src="https://raw.githubusercontent.com/FromAtotheZ/OpenHDS/main/docs/img/scope_keyboard.png" alt="The letter keyboard" width="320"> |
+  | The keypad for numbers ([how](https://github.com/FromAtotheZ/OpenHDS/blob/main/docs/USING.md#typing-a-value-on-the-scope)) | The keyboard for a unit |
+
 - **Limit alarm**: above, below or outside two limits; red reading, badge, beep.
   [More](https://github.com/FromAtotheZ/OpenHDS/blob/main/docs/USING.md#the-limit-alarm)
 - **On the scope screen**: Measure > Multimeter shows the reading as one line under the plot while you use the
