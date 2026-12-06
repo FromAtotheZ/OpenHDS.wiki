@@ -14,8 +14,8 @@ The pictures without traces come from the project's emulator, which shows the me
 
 ## Decoding
 
-DMX512 with RDM, UART / RS485, LIN, I2C, SPI, CAN, WS2812 and NEC infrared, decoded from the capture memory. The
-decoder sits in the Save menu. The result is one line at the bottom edge of the plot; Details opens the values as a
+DMX512 with RDM, UART / RS485, LIN, I2C, SPI, CAN, WS2812, NEC infrared and Modbus RTU, decoded from the capture
+memory. The decoder sits in the Save menu. The result is one line at the bottom edge of the plot; Details opens the values as a
 list beside the waveform. A packet hunt repeats captures until a packet matches; a packet log keeps what went by.
 [DECODING.md](https://github.com/FromAtotheZ/OpenHDS/blob/main/docs/DECODING.md)
 
@@ -25,6 +25,16 @@ list beside the waveform. A packet hunt repeats captures until a packet matches;
 | The result: one line, the waveform stays clear | The Decode soft keys | Details: the values as a list |
 
 These three are from a real HDS2202S decoding a DMX test frame from its own generator.
+
+- **DMX frames** (Screen memory = Strips): the refresh rate on the result line (`122.0Hz`), the frame's length and the
+  time from break to break over USB; more than 512 slots and breaks under 1196 µs apart are marked.
+- **Glitches**: pulses shorter than half a bit are counted ("3 glitches").
+- **CAN** finds its polarity, so CANH on CH1 and CANL on CH2 (Source CH1-CH2) works; each bit is read at 75 %.
+- **Analysis modes**: Meas marks values it cannot vouch for (`~` too few periods, `>` clipped); FFT has a Blackman
+  window, THD and the five strongest peaks.
+- **Tried on a real scope**: every one-wire protocol, played by the scope's own generator (`tools/gen_protocol_test.py`).
+
+<img src="https://raw.githubusercontent.com/FromAtotheZ/OpenHDS/main/docs/img/decode_fft_details.png" alt="FFT Details: the peak, THD and the five strongest peaks" width="480">
 
 ## The multimeter
 
@@ -48,6 +58,11 @@ These three are from a real HDS2202S decoding a DMX test frame from its own gene
 
 - **Limit alarm**: above, below or outside two limits; red reading, badge, beep.
   [More](https://github.com/FromAtotheZ/OpenHDS/blob/main/docs/USING.md#the-limit-alarm)
+- **High-voltage warning**, on by default: from 60 V DC or 30 V AC (both settable) the reading turns red and the
+  header says HIGH V; an overload in V counts too.
+  [More](https://github.com/FromAtotheZ/OpenHDS/blob/main/docs/USING.md#the-high-voltage-warning)
+
+  <img src="https://raw.githubusercontent.com/FromAtotheZ/OpenHDS/main/docs/img/scope_meter_hv.png" alt="The meter at 123.40 V DC with the high-voltage warning" width="320">
 - **On the scope screen**: Measure > Multimeter shows the reading as one line under the plot while you use the
   scope. [More](https://github.com/FromAtotheZ/OpenHDS/blob/main/docs/USING.md#the-multimeter-on-the-scope-screen)
 
@@ -103,4 +118,7 @@ Safe mode also puts Screen memory back to Full and Menus back to List.
 
 The whole sample memory (`:MEMory?`), the screen as a picture (`:SNAP?`), the decoder's report (`:DECode?`), the
 multimeter's sensor and alarm (`:DECode SENsor ...`, `:DECode? S`), themes, remote keys and firmware updates. The
-[[Desktop app|Desktop-app]] uses all of these.
+scope also says what it has (`:DECode? C`), lists its menus' rows (`:DECode? R`), backs up its whole flash without
+a probe (`:MEMory? F`, or `tools/usb_backup.py`), and plays a waveform from the PC in its generator (`:DECode GEN L`).
+A malformed command no longer switches it off. The [[Desktop app|Desktop-app]] uses all of these; every command is in
+[SCPI.md](https://github.com/FromAtotheZ/OpenHDS/blob/main/docs/SCPI.md).

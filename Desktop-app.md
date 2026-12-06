@@ -1,6 +1,6 @@
 A PC app for the scope: live view, recordings with DMX / RDM timing and voltage checks, the scope's screen and keys,
 multimeter (with a Sensors panel) and generator pages, a Themes page, and firmware updates. It decodes the same
-eight protocols as the scope and has a simulated scope, so you can try it without hardware.
+nine protocols as the scope (Modbus RTU too) and has a simulated scope, so you can try it without hardware.
 
 ![The desktop app: a capture with its decoded packets](https://raw.githubusercontent.com/FromAtotheZ/OpenHDS/main/docs/img/app_capture.png)
 
@@ -36,6 +36,18 @@ DMX / RDM test frames of the patched firmware:
 the scope's screen, and Preview / Save to the scope:
 
 <img src="https://raw.githubusercontent.com/FromAtotheZ/OpenHDS/main/docs/img/app_themes.png" alt="The Themes page" width="720">
+
+**Spectrum**: the capture's spectrum with windows, averaging, a peak table, THD, SINAD and ENOB.
+
+**Bode plot**: a frequency sweep with the scope's generator (CH1 its output, CH2 the circuit's), gain and phase, the
+corner or notch frequency and the margins. It asks before switching the generator on and puts every setting back.
+
+**Multimeter, more**: HOLD that the app keeps (Delayed, Stable, Auto) and a log that writes on a change, stops after a
+set time, and ends with a summary line.
+
+**Device dialog**: besides the update, *Scope menus* (every list of the scope as it shows it), *Backup* (the scope's
+whole flash, read twice, kept on your PC: do not share it) and *SCPI bridge* (a local port, 127.0.0.1:5025, for pyvisa
+and your own scripts, through the app's own safety checks; off until you switch it on).
 
 **Firmware update** (*Device* at the bottom left, then *Update firmware*): installs a `Scope.upp` over USB. It checks the package, makes the
 scope a drive, copies the file, waits for the restart and compares the build number:
