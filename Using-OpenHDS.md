@@ -29,6 +29,9 @@ These three are from a real HDS2202S decoding a DMX test frame from its own gene
 - **DMX frames** (Screen memory = Strips): the refresh rate on the result line (`122.0Hz`), the frame's length and the
   time from break to break over USB; more than 512 slots and breaks under 1196 µs apart are marked.
 - **Glitches**: pulses shorter than half a bit are counted ("3 glitches").
+- **Time from the trigger** for every packet (Screen memory = Strips): in the Details title (`PACKET 2/3 -320us`)
+  and in front of each packet line over USB and in DECODE.TXT (`trig=-320us`). A DMX capture that begins inside a
+  frame is no longer read upside down now and then.
 - **CAN** finds its polarity, so CANH on CH1 and CANL on CH2 (Source CH1-CH2) works; each bit is read at 75 %.
 - **Analysis modes**: Meas marks values it cannot vouch for (`~` too few periods, `>` clipped); FFT has a Blackman
   window, THD and the five strongest peaks.
