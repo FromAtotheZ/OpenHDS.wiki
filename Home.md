@@ -28,8 +28,8 @@ Also: the **[[Desktop app|Desktop-app]]** and **[[Building and contributing|Buil
 
 ## Before you install
 
-- **Developed and used on the HDS2202S.** The other models run the same program and should work, but have not
-  been tried yet: a report from yours helps.
+- **Developed and used on the HDS2202S, and working on an HDS242S** by a user's [report](https://github.com/FromAtotheZ/OpenHDS/issues/2). The other
+  models run the same program and should work: a report from yours helps.
 - **Going back** is installing OWON's own file; **safe mode** (hold Back while switching on) starts the scope without
   OpenHDS. Should an install ever leave a scope dark, it can be written back with a debug probe
   ([RECOVERY.md](https://github.com/FromAtotheZ/OpenHDS/blob/main/docs/RECOVERY.md)).

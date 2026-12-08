@@ -77,4 +77,5 @@ From a checkout of the repository: [desktop/README.md](https://github.com/FromAt
 ## Models
 
 It works with every model on the [[Models]] page: it shows the model, uses that model's time bases, and leaves out
-the generator where there is none. It was checked against one real HDS2202S; the other models only in its simulator.
+the generator where there is none. It was checked against one real HDS2202S, and a user has reported it
+working with an HDS242S; the other models only in its simulator.
