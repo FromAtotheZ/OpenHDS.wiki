@@ -1,9 +1,9 @@
-**OpenHDS** is a firmware patch and a set of tools for the OWON HDS200 / HDS300 handheld oscilloscopes: protocol
-decoding on the scope, list menus, a reworked multimeter with sensors and a limit alarm, colour themes, a PC app
-and an emulator.
+**OpenHDS gets more out of your OWON HDS200 / HDS300 handheld oscilloscope**: protocol decoding on the scope,
+menus as easy lists, a reworked multimeter with sensors and a limit alarm, colour themes, and a desktop app.
+Free and open source.
 
-It is unofficial: not made, endorsed or supported by OWON. **It contains no OWON firmware.** The patcher page
-applies OpenHDS to OWON's own update file, which you download from OWON.
+You add it to OWON's own firmware file for your scope with the patcher page, offline in your browser, and install it
+like any OWON update. Installing OWON's file again takes you back.
 
 | | |
 |---|---|
@@ -28,12 +28,13 @@ Also: the **[[Desktop app|Desktop-app]]** and **[[Building and contributing|Buil
 
 ## Before you install
 
-- **Only the HDS2202S has been tested.** The other models run the same program, but nobody has tried OpenHDS
-  on their hardware yet.
-- A failed install can leave the scope dark. It then has to be opened and written back with a debug probe
+- **Developed and used on the HDS2202S.** The other models run the same program but have not been tried on their
+  hardware yet: a report from yours helps.
+- **Going back** is installing OWON's own file; **safe mode** (hold Back while switching on) starts the scope without
+  OpenHDS. Should an install ever leave a scope dark, it can be written back with a debug probe
   ([RECOVERY.md](https://github.com/FromAtotheZ/OpenHDS/blob/main/docs/RECOVERY.md)).
-- You use it at your own risk; read the
-  [disclaimer](https://github.com/FromAtotheZ/OpenHDS#disclaimer).
+- OpenHDS is an independent project, not made or supported by OWON, and comes as is
+  ([disclaimer](https://github.com/FromAtotheZ/OpenHDS#disclaimer)).
 
 ## Questions and reports
 

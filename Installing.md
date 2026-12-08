@@ -1,6 +1,5 @@
-This is the install with a picture for each step. The full notes, with the risks, are in
-**[INSTALL.md](https://github.com/FromAtotheZ/OpenHDS/blob/main/release/INSTALL.md)**: read them before your first
-install.
+This is the install with a picture for each step. The full notes, with the way back and what to do if something
+goes wrong, are in **[INSTALL.md](https://github.com/FromAtotheZ/OpenHDS/blob/main/release/INSTALL.md)**.
 
 ## You need two files
 
