@@ -40,7 +40,12 @@ the scope's screen, and Preview / Save to the scope:
 **Spectrum**: the capture's spectrum with windows, averaging, a peak table, THD, SINAD and ENOB.
 
 **Bode plot**: a frequency sweep with the scope's generator (CH1 its output, CH2 the circuit's), gain and phase, the
-corner or notch frequency and the margins. It asks before switching the generator on and puts every setting back.
+corner or notch frequency and the margins. It asks before switching the generator on and puts every setting back. The plot keeps still while the
+points come in (the frequency axis is the sweep's whole span from the first point).
+
+**Compact mode**: *Compact* at the bottom left makes a small window. Its *Show* menu picks what each page keeps:
+the multimeter's reading alone makes a small voltage display; the Oscilloscope page keeps its controls, picture or
+packet line, the Generator its output or preview, the Bode plot its gain or phase. The choice is kept per page.
 
 **Multimeter, more**: HOLD that the app keeps (Delayed, Stable, Auto) and a log that writes on a change, stops after a
 set time, and ends with a summary line.
