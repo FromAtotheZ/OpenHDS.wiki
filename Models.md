@@ -15,6 +15,8 @@ patcher page makes it from OWON's own file for yours, and it should work on all 
 
 **Check your version** on the About page of the System menu. Its first number must be the one in the table (2, 4
 or 8). If it is an older version of the same line (for example V2.3.0), install OWON's own current file first.
+If it is a newer version of the same line (for example V4.10.0), the patcher page can make a
+[forced file](https://github.com/FromAtotheZ/OpenHDS/blob/main/release/INSTALL.md#if-your-scope-shows-a-newer-version-the-forced-file).
 
 <img src="https://raw.githubusercontent.com/FromAtotheZ/OpenHDS/main/docs/img/owon_about.png" alt="OWON's About page: model and version" width="480">
 
