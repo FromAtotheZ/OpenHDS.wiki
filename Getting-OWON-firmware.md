@@ -69,7 +69,7 @@ you start. Compare the file's SHA-256 with the one for your model in
   same way as an OpenHDS update, then make the patched file. See [[Installing]].
 - **Your scope shows a newer version of the same line** (for example V4.10.0 where the table says V4.7.1): OWON's
   page has no file of that version; take the one from the table. The scope would refuse the patched file as too
-  old, so make a forced file in the patcher page: [how, and what to know first](https://github.com/FromAtotheZ/OpenHDS/blob/main/release/INSTALL.md#if-your-scope-shows-a-newer-version-the-forced-file).
+  old, so make a forced file in the patcher page: [how, and what to know first](https://github.com/FromAtotheZ/OpenHDS/blob/main/release/INSTALL.md#if-your-scope-shows-a-newer-version-the-forced-file). **Read the warning there first: the screen may stay dark, so have OWON's file of your own version before you start.**
 - **The patcher page says "Not done"** although you followed these steps: OWON may have put out a newer file than
   the one this release was made for, and the patch does not fit it. Please
   [open an issue](https://github.com/FromAtotheZ/OpenHDS/issues/new?template=bug_report.yml) with the entry's name

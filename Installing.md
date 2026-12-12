@@ -13,7 +13,7 @@ and `patch-files-for-python_build<N>.zip` holds the same patches for the Python 
 Also: a USB cable and a charged battery, and a scope that already runs OWON's current version of its line (V2.5.1,
 V4.7.1 or V8.8.2; see [[Models]]). If it shows an older version of the same line, install OWON's own file first, the
 same way as in step 2 below. If it shows a newer version of the same line (V4.10.0, for example), tick the page's
-box for a forced file and type your scope's version: [what that means](https://github.com/FromAtotheZ/OpenHDS/blob/main/release/INSTALL.md#if-your-scope-shows-a-newer-version-the-forced-file).
+box for a forced file and type your scope's version: [what that means](https://github.com/FromAtotheZ/OpenHDS/blob/main/release/INSTALL.md#if-your-scope-shows-a-newer-version-the-forced-file). **Read the warning there first: the screen may stay dark, so have OWON's file of your own version before you start.**
 
 ## Step 1: make the patched file
 
