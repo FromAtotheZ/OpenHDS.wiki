@@ -11,7 +11,7 @@ patcher page makes it from OWON's own file for yours, and it should work on all 
 | HDS2102S, HDS2102, HDS310S | V4.7.1 | should work; not tried on one yet |
 | HDS242S | V8.8.2 | **works**: installed by a user, who reported back ([report](https://github.com/FromAtotheZ/OpenHDS/issues/2)) |
 | HDS242, HDS272, HDS307S | V8.8.2 | should work: the same file as the HDS242S's but for the name |
-| HDS272S, only one that already shows V8.x | V8.8.2 (made from the HDS272's file) | should work: the same file as the HDS242S's but for the name |
+| HDS272S, only one that already shows V8.x | V8.8.2 (made from the HDS272's file) | should work: the same file as the HDS272's but for the name |
 
 **Check your version** on the About page of the System menu. Its first number must be the one in the table (2, 4
 or 8). If it is an older version of the same line (for example V2.3.0), install OWON's own current file first.
