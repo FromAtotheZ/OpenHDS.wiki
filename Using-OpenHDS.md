@@ -39,6 +39,16 @@ These three are from a real HDS2202S decoding a DMX test frame from its own gene
 
 <img src="https://raw.githubusercontent.com/FromAtotheZ/OpenHDS/main/docs/img/decode_fft_details.png" alt="FFT Details: the peak, THD and the five strongest peaks" width="480">
 
+## Saving a waveform to a file
+
+Since build 29977833 the file from **Save** > **File type** Wave > **Save file** (`wave1.csv` ... `wave4.csv`) holds
+the capture as it was taken. OWON's own export loses two samples at every 600th row and ends in rows left over from
+an earlier capture; OpenHDS writes every sample and stops where the capture ends: 3968 rows at 4K, 7968 at 8K.
+
+To get the file onto the PC, switch **System** > **USB** to MSC, or leave the scope as it is and run
+`python tools/usb_file.py wave1.csv`. More:
+[USING.md](https://github.com/FromAtotheZ/OpenHDS/blob/main/docs/USING.md#saving-a-waveform-to-a-file).
+
 ## A spectrum and a Bode plot, each on its own screen
 
 Since build 29930842. Press **Hori** and step the row **XY / FFT / Bode**: Off is the scope screen, XY is OWON's XY
