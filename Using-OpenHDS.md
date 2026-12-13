@@ -39,6 +39,24 @@ These three are from a real HDS2202S decoding a DMX test frame from its own gene
 
 <img src="https://raw.githubusercontent.com/FromAtotheZ/OpenHDS/main/docs/img/decode_fft_details.png" alt="FFT Details: the peak, THD and the five strongest peaks" width="480">
 
+## A spectrum and a Bode plot, each on its own screen
+
+Since build 29930842. Press **Hori** and step the row **XY / FFT / Bode**: Off is the scope screen, XY is OWON's XY
+mode, and **FFT** and **Bode** open a plot that takes the whole screen. **Back** leaves it. The four soft keys under
+the plot are its own: Run / Stop, Marker, Details, Settings.
+
+| | |
+|---|---|
+| <img src="https://raw.githubusercontent.com/FromAtotheZ/OpenHDS/main/docs/img/plot_fft.png" alt="The FFT screen: a spectrum with its peaks numbered" width="400"> | <img src="https://raw.githubusercontent.com/FromAtotheZ/OpenHDS/main/docs/img/plot_bode_marker.png" alt="The Bode screen: gain and phase of a low-pass with a marker on its corner" width="400"> |
+| **FFT**: the spectrum, live while it runs. Marker, scale, window and an average are in its settings. | **Bode** (models with a generator): gain and phase over frequency. Wire Gen Out to the circuit's input and CH1, the circuit's output to CH2, and press Run twice: the first press says that the generator's output goes on. |
+
+On the Bode screen, with a marker on, the **up** arrow sweeps the decade around it in finer steps (or from marker A
+to marker B), **down** sweeps the whole range again, and **Refine = Auto** in its settings adds points by itself
+where the curve bends.
+
+The Bode screen has been tried with a plain wire as the circuit and with computed circuits in the emulator (the two
+pictures are from the emulator), not yet on a real filter. [All of it, with the limits](https://github.com/FromAtotheZ/OpenHDS/blob/main/docs/DECODING.md#the-plot-screens-fft-and-bode).
+
 ## The multimeter
 
 - **The meter screen**: a large reading, minimum / average / maximum, a bar, a trend and a log to a file, with its
