@@ -46,7 +46,7 @@ the capture as it was taken. OWON's own export loses two samples at every 600th 
 an earlier capture; OpenHDS writes every sample and stops where the capture ends: 3968 rows at 4K, 7968 at 8K.
 
 To get the file onto the PC, switch **System** > **USB** to MSC, or leave the scope as it is and run
-`python tools/usb_file.py wave1.csv`. More:
+`python tools/usb_file.py wave1.csv`, or use the desktop app: Device dialog > Files > Fetch files…. More:
 [USING.md](https://github.com/FromAtotheZ/OpenHDS/blob/main/docs/USING.md#saving-a-waveform-to-a-file).
 
 ## A spectrum and a Bode plot, each on its own screen
