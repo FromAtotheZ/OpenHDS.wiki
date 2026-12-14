@@ -14,11 +14,19 @@ The pictures without traces come from the project's emulator, which shows the me
 
 ### F1 to F4 without a list
 
-Since build 30018518 the four soft keys are quick keys on the plain scope screen: **F1** puts the time base and the
-horizontal position on the arrows, **F2** steps the cursor type (off, CH1 voltage, CH2 voltage, time), **F3** picks
-which cursor the arrows move (A, B, both) and **F4** arms a single-shot trigger (again: back to Auto). The four names
-show on the bottom edge of the plot for three seconds. More:
-[USING.md](https://github.com/FromAtotheZ/OpenHDS/blob/main/docs/USING.md#without-a-list-f1-to-f4).
+The four soft keys are quick keys on the plain scope screen (since build 30018518).
+
+With cursors off: **F1** puts the time base and the horizontal position on the arrows, **F2** switches the cursors
+on and **F4** arms a single-shot trigger (again: back to Auto). The four names show on the bottom edge of the plot
+for three seconds.
+
+With cursors on (since build 30054796) the bottom edge shows the **cursor bar**, which stays: the cursor type and
+the readings `A:`, `B:` and `d:` (the difference), each above its key. **F1** steps the type (CH1 voltage, CH2
+voltage, time, off); **F2**, **F3** and **F4** give the arrows to cursor A, cursor B or both.
+
+![The cursor bar](https://raw.githubusercontent.com/FromAtotheZ/OpenHDS/main/docs/img/scope_cursor_bar.png)
+
+More: [USING.md](https://github.com/FromAtotheZ/OpenHDS/blob/main/docs/USING.md#without-a-list-f1-to-f4).
 
 ## Decoding
 
