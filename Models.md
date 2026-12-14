@@ -24,6 +24,12 @@ The patcher page lists the same scopes, each with the OWON file it needs, and pi
 
 <img src="https://raw.githubusercontent.com/FromAtotheZ/OpenHDS/main/docs/img/patcher_1_open.png" alt="The patcher page lists the scopes and OWON's files" width="560">
 
+**Experimental, never run on a real scope:** builds for the newer board with 1 MB of flash, for the HDS320S on
+V6.1.0 and the HDS242S on V11.0.0. They have run in an emulator only. A failed install needs a debug probe to recover,
+so they are for someone who has one and has read out the scope's flash first. The HDS242S V11.0.0 entry also needs a
+stock package made from a flash backup, because OWON offers no V11 file. See
+[INSTALL.md, "Which scopes"](https://github.com/FromAtotheZ/OpenHDS/blob/main/release/INSTALL.md#which-scopes).
+
 **Not supported:** scopes still on older firmware (HDS2102(S) V1.x or V2.0.x, HDS242/272 V3 to V6). A scope takes
 only files of its own first version number, so these cannot move to V8 either. An HDS272S on V6 refuses the files
 ("upgrade error 4") and stays as it is.
