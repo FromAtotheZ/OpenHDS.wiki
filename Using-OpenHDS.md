@@ -12,6 +12,14 @@ move, left / right change a value, right on a row ending in `>` opens a second l
 
 The pictures without traces come from the project's emulator, which shows the menus only.
 
+### F1 to F4 without a list
+
+Since build 30018518 the four soft keys are quick keys on the plain scope screen: **F1** puts the time base and the
+horizontal position on the arrows, **F2** steps the cursor type (off, CH1 voltage, CH2 voltage, time), **F3** picks
+which cursor the arrows move (A, B, both) and **F4** arms a single-shot trigger (again: back to Auto). The four names
+show on the bottom edge of the plot for three seconds. More:
+[USING.md](https://github.com/FromAtotheZ/OpenHDS/blob/main/docs/USING.md#without-a-list-f1-to-f4).
+
 ## Decoding
 
 DMX512 with RDM, UART / RS485, LIN, I2C, SPI, CAN, WS2812, NEC infrared and Modbus RTU, decoded from the capture
