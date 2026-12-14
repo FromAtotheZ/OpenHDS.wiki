@@ -72,6 +72,10 @@ On the Bode screen, with a marker on, the **up** arrow sweeps the decade around 
 to marker B), **down** sweeps the whole range again, and **Refine = Auto** in its settings adds points by itself
 where the curve bends.
 
+Since build 30025360 the Decode list's **Input** row says which channel has Gen Out and the circuit's input: CH1 (the
+usual way) or CH2, with the output on the other one. A sweep that finds nothing on the output's channel now says
+"no signal on CH2 (the output)" instead of showing that channel's noise as a curve.
+
 The Bode screen has been tried with a plain wire as the circuit and with computed circuits in the emulator (the two
 pictures are from the emulator), not yet on a real filter. [All of it, with the limits](https://github.com/FromAtotheZ/OpenHDS/blob/main/docs/DECODING.md#the-plot-screens-fft-and-bode).
 
