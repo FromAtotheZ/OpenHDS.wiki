@@ -8,6 +8,14 @@ Trigger, CH, Hori, Measure, Save and System open a list at the side of the scree
 move, left / right change a value, right on a row ending in `>` opens a second list, Back closes.
 [More](https://github.com/FromAtotheZ/OpenHDS/blob/main/docs/USING.md#the-list-menus)
 
+Since build 30214084 **Hori**, **CH** and **Trigger** give you the arrows first: one tap, and the arrows change the time
+base and position, a channel's position and volts per division, or the trigger level, with the plot in full view.
+Tapped again, Hori and Trigger open their list and CH changes to the other channel; **held** for half a second, each
+opens its list. The System list's row **Menu keys** (List first) brings back the list at the first press.
+[More](https://github.com/FromAtotheZ/OpenHDS/blob/main/docs/USING.md#hori-ch-and-trigger-arrows-first)
+
+![Hori tapped once](https://raw.githubusercontent.com/FromAtotheZ/OpenHDS/main/docs/img/scope_menu_keys.png)
+
 <img src="https://raw.githubusercontent.com/FromAtotheZ/OpenHDS/main/docs/img/scope_system.png" alt="The System menu as a list" width="480">
 
 The pictures without traces come from the project's emulator, which shows the menus only.
@@ -17,7 +25,7 @@ The pictures without traces come from the project's emulator, which shows the me
 The four soft keys are quick keys on the plain scope screen (since build 30018518).
 
 With cursors off: **F1** puts the time base and the horizontal position on the arrows, **F2** switches the cursors
-on and **F4** arms a single-shot trigger (again: back to Auto). The four names show on the bottom edge of the plot
+on and **F4** steps the trigger sweep (Auto, Normal, Single). The four names show on the bottom edge of the plot
 for three seconds.
 
 With cursors on (since build 30054796) the bottom edge shows the **cursor bar**, which stays: the cursor type and
@@ -67,7 +75,7 @@ To get the file onto the PC, switch **System** > **USB** to MSC, or leave the sc
 
 ## A spectrum and a Bode plot, each on its own screen
 
-Since build 29930842. Press **Hori** and step the row **XY / FFT / Bode**: Off is the scope screen, XY is OWON's XY
+Since build 29930842. Open the Horizontal list (**Hori** held, or tapped twice) and step the row **XY / FFT / Bode**: Off is the scope screen, XY is OWON's XY
 mode, and **FFT** and **Bode** open a plot that takes the whole screen. **Back** leaves it. The four soft keys under
 the plot are its own: Run / Stop, Marker, Details, Settings.
 

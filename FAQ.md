@@ -6,7 +6,8 @@ the page checks that it is exactly the file the patch was made for.
 ### Which files do I download from a release?
 
 Only `OpenHDS_patcher_build<N>.html`. With OWON's own `Scope.upp` for your model, that is all you need: the page
-holds the patches for every model. `OpenHDS-Desktop-windows.zip` is the PC app (optional), and
+holds the patches for every model. `OpenHDS-Desktop-windows.zip` and
+`OpenHDS-Desktop-linux-x86_64.tar.gz` are the PC app (optional), and
 `patch-files-for-python_build<N>.zip` holds the same patches for the Python tool (not needed with the page).
 
 ### Where do I get OWON's firmware?

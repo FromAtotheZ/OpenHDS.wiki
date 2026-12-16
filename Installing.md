@@ -7,7 +7,8 @@ goes wrong, are in **[INSTALL.md](https://github.com/FromAtotheZ/OpenHDS/blob/ma
 - **The patcher page** `OpenHDS_patcher_build<N>.html` from the
   [latest release](https://github.com/FromAtotheZ/OpenHDS/releases/latest). It holds the patches for every model.
 
-The release's other files: `OpenHDS-Desktop-windows.zip` is the [[desktop app|Desktop-app]] (not needed to install),
+The release's other files: `OpenHDS-Desktop-windows.zip` and `OpenHDS-Desktop-linux-x86_64.tar.gz` are the
+[[desktop app|Desktop-app]] (not needed to install),
 and `patch-files-for-python_build<N>.zip` holds the same patches for the Python tool (not needed with the page).
 
 Also: a USB cable and a charged battery, and a scope that already runs OWON's current version of its line (V2.5.1,

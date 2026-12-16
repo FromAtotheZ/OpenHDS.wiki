@@ -70,6 +70,21 @@ scope a drive, copies the file, waits for the restart and compares the build num
 The program is not signed, so Windows warns about an unknown publisher the first time. If it does not start, look
 at `logs\OpenHDS-Desktop-start.log` beside the program.
 
+## Without Python (Linux)
+
+For a 64-bit PC with Ubuntu 22.04, Debian 12, Fedora 36 or newer.
+
+1. Download `OpenHDS-Desktop-linux-x86_64.tar.gz` from the
+   [latest release](https://github.com/FromAtotheZ/OpenHDS/releases/latest) and unpack it anywhere:
+   `tar xf OpenHDS-Desktop-linux-x86_64.tar.gz`
+2. In the folder `OpenHDS-Desktop`, run `./install.sh` once. It asks for your password and installs the USB rule,
+   without which only root may open the scope, and puts the app into the menu. Plug the scope in again afterwards.
+3. Start `./OpenHDS-Desktop`. Add `--sim` to try it with the simulated scope; that needs no step 2.
+
+It has been tried with a simulated scope on a virtual USB bus, the firmware update included, but **not yet with a real
+scope on a Linux PC**. If you do, please
+[say how it went](https://github.com/FromAtotheZ/OpenHDS/discussions).
+
 ## With Python
 
 From a checkout of the repository: [desktop/README.md](https://github.com/FromAtotheZ/OpenHDS/blob/main/desktop/README.md).
