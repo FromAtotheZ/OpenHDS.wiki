@@ -163,6 +163,11 @@ byte lane) but redraws the whole screen on every change, so keys feel slower. Us
 ## Safe mode
 
 Hold **Back** while switching on and keep it down for 10 seconds: OpenHDS stays off until the next power-off.
+
+Without a key held, the OpenHDS start screen shows until the scope is ready (since build 30153717; before, OWON's own
+screens were up for the first ten seconds):
+
+![The start screen](https://raw.githubusercontent.com/FromAtotheZ/OpenHDS/main/docs/img/start_screen.png)
 Safe mode also puts Screen memory back to Full and Menus back to List.
 
 ## Over USB

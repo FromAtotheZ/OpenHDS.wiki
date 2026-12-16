@@ -24,9 +24,10 @@ The patcher page lists the same scopes, each with the OWON file it needs, and pi
 
 <img src="https://raw.githubusercontent.com/FromAtotheZ/OpenHDS/main/docs/img/patcher_1_open.png" alt="The patcher page lists the scopes and OWON's files" width="560">
 
-**Experimental, never run on a real scope:** builds for the newer board with 1 MB of flash, for the HDS320S on
-V6.1.0 and the HDS242S on V11.0.0. They have run in an emulator only. A failed install needs a debug probe to recover,
-so they are for someone who has one and has read out the scope's flash first. The HDS242S V11.0.0 entry also needs a
+**Experimental:** builds for the newer board with 1 MB of flash. The one for the HDS242S on V11.0.0 works on one,
+installed by its owner ([report](https://github.com/FromAtotheZ/OpenHDS/issues/10)); the one for the HDS320S on
+V6.1.0 has run in an emulator only. A failed install needs a debug probe to recover, so they are for someone who has
+one and has read out the scope's flash first. The HDS242S V11.0.0 entry also needs a
 stock package made from a flash backup, because OWON offers no V11 file. See
 [INSTALL.md, "Which scopes"](https://github.com/FromAtotheZ/OpenHDS/blob/main/release/INSTALL.md#which-scopes).
 
