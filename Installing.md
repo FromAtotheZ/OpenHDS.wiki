@@ -32,7 +32,8 @@ your way back).
 ![The patcher page after choosing OWON's HDS2202S file](https://raw.githubusercontent.com/FromAtotheZ/OpenHDS/main/docs/img/patcher_2_done.png)
 
 **HDS272 V8 file:** the page asks which scope it is for. Pick yours (HDS272, HDS272S with OpenHDS, or HDS272S with
-OWON's own firmware); the Save button comes after that.
+OWON's own firmware); the Save button comes after that. The same goes for the **HDS242 V8 file** since build 30469525:
+HDS242, Hanmatek HO52 with OpenHDS, or HO52 with OWON's own firmware.
 
 ![The page asks which scope OWON's HDS272 V8 file is for](https://raw.githubusercontent.com/FromAtotheZ/OpenHDS/main/docs/img/patcher_3_choice.png)
 

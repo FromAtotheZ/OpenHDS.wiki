@@ -24,13 +24,14 @@ The pictures without traces come from the project's emulator, which shows the me
 
 The four soft keys are quick keys on the plain scope screen (since build 30018518).
 
-With cursors off: **F1** puts the time base and the horizontal position on the arrows, **F2** switches the cursors
-on and **F4** steps the trigger sweep (Auto, Normal, Single). The four names show on the bottom edge of the plot
+With cursors off: **F1** switches the cursors on, **F2** puts the time base and the horizontal position on the arrows
+(up to build 30214084 the two were the other way round) and **F4** steps the trigger sweep (Auto, Normal, Single). The four names show on the bottom edge of the plot
 for three seconds.
 
 With cursors on (since build 30054796) the bottom edge shows the **cursor bar**, which stays: the cursor type and
 the readings `A:`, `B:` and `d:` (the difference), each above its key. **F1** steps the type (CH1 voltage, CH2
-voltage, time, off); **F2**, **F3** and **F4** give the arrows to cursor A, cursor B or both.
+voltage, time, off); **F2**, **F3** and **F4** give the arrows to cursor A, cursor B or both. **Back** switches the
+cursors off, and F1 brings them back with the same type (since build 30469525).
 
 ![The cursor bar](https://raw.githubusercontent.com/FromAtotheZ/OpenHDS/main/docs/img/scope_cursor_bar.png)
 

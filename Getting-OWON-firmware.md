@@ -40,9 +40,10 @@ Open **[en.owon.com.cn/download.html](https://en.owon.com.cn/download.html)** an
 | HDS272 | HDS272 | `V8` | HDS272_V8 | V8.8.2 |
 | HDS307S | HDS307S | `V8` | HDS307S_V8 | V8.8.2 |
 | HDS272S, **only if it shows V8.x** | **HDS272** | `V8` | HDS272_V8 | V8.8.2 |
+| Hanmatek HO52, **only if it shows V8.x** | **HDS242** | `V8` | HDS242_V8 | V8.8.2 |
 
-OWON has no V8 file for the HDS272S; the patcher page makes it from the HDS272's file and asks which of the two your
-scope is.
+OWON has no V8 file for the HDS272S, and Hanmatek offers none for the HO52. The patcher page makes them from the file in
+the table and asks which of the two scopes yours is.
 
 ## 3. Unpack it
 
