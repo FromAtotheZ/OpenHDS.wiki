@@ -37,9 +37,26 @@ one and has read out the scope's flash first. The HDS242S V11.0.0 entry also nee
 stock package made from a flash backup, because OWON offers no V11 file. See
 [INSTALL.md, "Which scopes"](https://github.com/FromAtotheZ/OpenHDS/blob/main/release/INSTALL.md#which-scopes).
 
-**Not supported:** scopes still on older firmware (HDS2102(S) V1.x or V2.0.x, HDS242/272 V3 to V6). A scope takes
-only files of its own first version number, so these cannot move to V8 either. An HDS272S on V6 refuses the files
-("upgrade error 4") and stays as it is.
+**Experimental: older firmware.** Scopes still on an older version run an older program, and a scope takes only files
+of its own first version number, so they cannot move to V8. Since 2026-12-20 the patcher page also patches OWON's files
+for these versions:
+
+| Scope | Version on its About page | OWON's file (entry on OWON's download page) |
+|---|---|---|
+| HDS2102S, HDS2102 | V1.5.1 | HDS2102Sv1.5.1, HDS2102v1.5.1 |
+| HDS2102S, HDS2102 | V2.0.4 | HDS2102S_v2.0.4, HDS2102_v2.0.4 |
+| HDS242S, HDS242, HDS272S, HDS272 | V3.3.3 | HDS242SV3, HDS242V3, HDS272SV3, HDS272V3 |
+| HDS242S, HDS242, HDS272S, HDS272 | V4.6.1 | HDS242SV4, HDS242V4, HDS272SV4, HDS272V4 |
+| HDS242S, HDS242, HDS272S, HDS272 | V5.7.1 | HDS242Sv5.7.1, HDS242v5.7.1, HDS272Sv5.7.1, HDS272v5.7.1 |
+| HDS242S, HDS242, HDS272S, HDS272 | V6.1.0 | HDS242Sv6.1.0, HDS242v6.1.0, HDS272Sv6.1.0, HDS272v6.1.0 |
+
+All of these have run in an emulator only; nobody has installed one. A failed install needs a debug probe to recover, so
+they are for someone who has one and has read out the scope's flash first. The PC app does not know these versions yet.
+Details: [INSTALL.md, "Which scopes"](https://github.com/FromAtotheZ/OpenHDS/blob/main/release/INSTALL.md#which-scopes).
+
+**Not supported:** versions that OWON offers no download of, such as the HDS272S on V7.x: the patcher page needs OWON's
+own file of exactly the version the scope runs. An HDS272S on V6 refuses the V8 files ("upgrade error 4") and stays as
+it is; for it, use the V6.1.0 entry above.
 
 **The HDS272S on V8:** for OWON's HDS272 V8 file the patcher page asks which scope it is for: the HDS272 with
 OpenHDS, the HDS272S with OpenHDS, or the HDS272S with OWON's own firmware (the way back).

@@ -45,6 +45,11 @@ Open **[en.owon.com.cn/download.html](https://en.owon.com.cn/download.html)** an
 OWON has no V8 file for the HDS272S, and Hanmatek offers none for the HO52. The patcher page makes them from the file in
 the table and asks which of the two scopes yours is.
 
+**An older version (the experimental builds):** OWON names the entries of the older versions otherwise, for example
+`HDS2102S_v2.0.4`, `HDS242SV3` or `HDS242Sv5.7.1`; [Models](Models) lists all of them. Their `Scope.upp` has another size
+than the files above: [release/models.md](https://github.com/FromAtotheZ/OpenHDS/blob/main/release/models.md) lists each
+file's size and SHA-256.
+
 ## 3. Unpack it
 
 The download is a zip named after the entry, for example `owon_hds2202s_v2.zip`. Unpack it. Inside is a folder,
